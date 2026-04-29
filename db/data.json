@@ -1,0 +1,303 @@
+{
+	"Games": [
+		{
+			"Title": "Touhou Reiiden",
+			"SubTitle": "Highly Responsive to Prayers",
+			"ShortTitle": "HRtP",
+			"Number": 1,
+			"ReleasedDate": "15/08/1997",
+			"Dev": "ZUN",
+			"Publisher": "Amusement Makers",
+		},
+		{
+			"Title": "Touhou Fuumaroku",
+			"SubTitle": "Story of Eastern Wonderland",
+			"ShortTitle": "SoEW",
+			"Number": 2,
+			"ReleasedDate": "15/08/1997",
+			"Dev": "ZUN",
+			"Publisher": "Amusement Makers",
+		},
+		{
+			"Title": "Touhou Yumejikuu",
+			"SubTitle": "Phantasmagoria of Dim. Dream",
+			"ShortTitle": "PoDD",
+			"Number": 3,
+			"ReleasedDate": "29/12/1997",
+			"Dev": "ZUN",
+			"Publisher": "Amusement Makers",
+			"split shooter"
+		},
+		{
+			"Title": "Touhou Gensoukyou",
+			"SubTitle": "Lotus Land Story",
+			"ShortTitle": "LLS",
+			"Number": 4,
+			"ReleasedDate": "14/08/1998",
+			"Dev": "ZUN",
+			"Publisher": "Amusement Makers",
+		},
+		{
+			"Title": "Touhou Kaikidan",
+			"SubTitle": "Mystic Square",
+			"ShortTitle": "MS",
+			"Number": 5,
+			"ReleasedDate": "30/12/1998",
+			"Dev": "ZUN",
+			"Publisher": "Amusement Makers",
+		},
+		{
+			"Title": "Touhou Koumakyou",
+			"SubTitle": "the Embodiment of Scarlet Devil",
+			"ShortTitle": "EoSD",
+			"Number": 6,
+			"ReleasedDate": "11/08/2002",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Youyoumu",
+			"SubTitle": "Perfect Cherry Blossom",
+			"ShortTitle": "PCB",
+			"Number": 7,
+			"ReleasedDate": "17/08/2003",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Suimusou",
+			"SubTitle": "Immaterial and Missing Power",
+			"ShortTitle": "IaMP",
+			"Number": 7.5,
+			"ReleasedDate": "30/12/2004",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Eiyashou",
+			"SubTitle": "Imperishable Night",
+			"ShortTitle": "IN",
+			"Number": 8,
+			"ReleasedDate": "15/08/2004",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Kaeitzuka",
+			"SubTitle": "Phantasmagoria of Flower View",
+			"ShortTitle": "PoFV",
+			"Number": 9,
+			"ReleasedDate": "14/08/2005",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Bunkachou",
+			"SubTitle": "Shoot the Bullet",
+			"ShortTitle": null,
+			"Number": 9.5,
+			"ReleasedDate": "30/12/2005",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Fuujinroku",
+			"SubTitle": "Mountain of Faith",
+			"shortTitle": "MoF",
+			"Number": 10,
+			"ReleasedDate": "17/08/2007",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Hisouten",
+			"SubTitle": "Scarlet Weather Rhapsody",
+			"shortTitle": "SWR",
+			"Number": 10.5,
+			"ReleasedDate": "25/05/2008",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Chireiden",
+			"SubTitle": "Subterranean Animism",
+			"shortTitle": "SA",
+			"Number": 11,
+			"ReleasedDate": "16/08/2008",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Seirensen",
+			"SubTitle": "Undefined Fantastic Object",
+			"shortTitle": "UFO",
+			"Number": 12,
+			"ReleasedDate": "15/08/2009",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Hisoutensoku",
+			"SubTitle": "Choudokyuu Ginyoru no Nazo o Oe",
+			"shortTitle": "soku",
+			"Number": 12.3,
+			"ReleasedDate": "15/08/2009",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Daburu Supoirā",
+			"SubTitle": "Double Spoiler",
+			"shortTitle": "DS",
+			"Number": 12.5,
+			"ReleasedDate": "14/03/2010",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Yousei Daisensou",
+			"SubTitle": "Great Fairy Wars",
+			"shortTitle": "GFW",
+			"Number": 12.8,
+			"ReleasedDate": "14/08/2010",
+			"Dev": "Team Shanghai Alice / Makoto Hirasaka",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Shinreibyou",
+			"SubTitle": "Ten Desires",
+			"shortTitle": "TD",
+			"Number": 13,
+			"ReleasedDate": "13/08/2011",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Shinkirou",
+			"SubTitle": "Hopeless Masquerade",
+			"shortTitle": "HM",
+			"Number": 13.5,
+			"ReleasedDate": "26/05/2013",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Kishinjou",
+			"SubTitle": "Double Dealing Character",
+			"shortTitle": "DDC",
+			"Number": 14,
+			"ReleasedDate": "26/05/2013",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Amanojaku",
+			"SubTitle": "Impossible Spell Card",
+			"shortTitle": "ISC",
+			"Number": 14.3,
+			"ReleasedDate": "11/05/2014",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Shinpiroku",
+			"SubTitle": "Urban Legand in Limbo",
+			"shortTitle": "ULL",
+			"Number": 14.5,
+			"ReleasedDate": "10/05/2015",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Kanjuden",
+			"SubTitle": "Legacy of Lunatic Kingdom",
+			"shortTitle": "LoLk",
+			"Number": 15,
+			"ReleasedDate": "14/08/2015",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Hyouibana",
+			"SubTitle": "Antinomy of Common Flowers",
+			"shortTitle": "AoCF",
+			"Number": 15.5,
+			"ReleasedDate": "28/12/2017",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Tenkuushou",
+			"SubTitle": "Hidden Star in Four Seasons",
+			"shortTitle": "HSiFS",
+			"Number": 16,
+			"ReleasedDate": "11/08/2017",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Hifuu	Nightmare Diary",
+			"SubTitle": "Violet Detector",
+			"shortTitle": "VD",
+			"Number": 16.5,
+			"ReleasedDate": "10/08/2018",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Kikeijuu",
+			"SubTitle": "Wily Beast and Weakest Creature",
+			"shortTitle": "WBaWC",
+			"Number": 17,
+			"ReleasedDate": "12/08/2019",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Gouyoku Ibun",
+			"SubTitle": "Sunken Fossil World",
+			"shortTitle": "SFW",
+			"Number": 17.5,
+			"ReleasedDate": "24/10/2021",
+			"Dev": "Twilight Frontier / Team Shanghai Alice",
+			"Publisher": "Twilight Frontier / Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Kouryuudou",
+			"SubTitle": "Unconnected Marketeers",
+			"shortTitle": "UM",
+			"Number": 18,
+			"ReleasedDate": "04/05/2021",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+
+		{
+			"Title": "Touhou Bulletphilia-tachi no Yami-Ichiba",
+			"SubTitle": "100th Black Market",
+			"shortTitle": null,
+			"Number": 18.5,
+			"ReleasedDate": "14/08/2022",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Juuouen",
+			"SubTitle": "Unfinished Dream of All Living Ghost",
+			"shortTitle": "UDoALG",
+			"Number": 19,
+			"ReleasedDate": "13/08/2023",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		},
+		{
+			"Title": "Touhou Kinjoukyou",
+			"SubTitle": "Fossilized Wonders",
+			"shortTitle": "FW",
+			"Number": 20,
+			"ReleasedDate": "17/08/2025",
+			"Dev": "Team Shanghai Alice",
+			"Publisher": "Team Shanghai Alice"
+		}
+	]
+}
